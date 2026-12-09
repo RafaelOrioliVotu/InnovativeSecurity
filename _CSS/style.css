@@ -1,0 +1,241 @@
+* {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    background-color: #F8FAFC;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 0px;
+    border: 1px solid black;
+    height: 943px;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    padding: 0px;
+}
+
+section {
+    width: 90%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+}
+
+footer {
+    background-color: #061830;
+    width: 100%;
+    font-size: 10px;
+    text-align: center;
+    border-top: 5px double black;
+    padding-top: 10px;
+
+    p {
+        margin: 0px;
+        color: #FFFFFF;
+    }
+}
+
+#logo {
+    margin: 0px;
+    width: 300px;
+    height: 150px;
+    align-self: center;
+}
+
+#ulnav {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #061830;
+    width: 100%;
+
+    li {
+        float: left;
+    }
+
+    li a {
+        font-weight: bold;
+        display: flex;
+        color: #FFFFFF;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+    }
+
+    li a:hover {
+        background-color: #bbe9ec;
+    }
+}
+
+.mainindex {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.mainsobre {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.moreinfo {
+    display: flex;
+    width: 90%;
+    height: 100px;
+    margin-top: 30px;
+    padding: 25px;
+    align-content: center;
+    text-align: justify;
+
+}
+
+.mainforms {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    h2 {
+        margin-bottom: 25px;
+        border-bottom: 5px solid #061830;
+    }
+}
+
+.articleindex {
+
+    width: 450px;
+    height: 300px;
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.articlesobre {
+    width: 80%;
+    height: 25%;
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.articleforms {
+    width: 45%;
+    height: 105%;
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+    align-items: center;
+    text-align: center;
+
+    h4 {
+        margin-bottom: 25px;
+    }
+}
+
+img {
+    width: 100%;
+    height: 75%;
+    margin: 0px;
+    border: none;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #061830;
+}
+
+h4 {
+    margin: 0px;
+    font-size: 20px;
+    color: #061830;
+}
+
+button {
+    font-size: 15px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 5px;
+    width: 150px;
+    height: 30px;
+    background-color: #00B4F0;
+    color: white;
+}
+
+.moreinfo {
+    position: relative;
+    display: none;
+    border: 1px solid #CBD5E1;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+
+button:hover {
+    background-color: #0090C4;
+}
+
+/* O body:has(...) é um seletor moderno do CSS que funciona como um "seletor de pai" (ou um "detector global"). */
+body:has(#dropbtn1:hover) #moreinfo1 {
+    display: block;
+}
+
+body:has(#dropbtn2:hover) #moreinfo2 {
+    display: block;
+}
+
+body:has(#dropbtn3:hover) #moreinfo3 {
+    display: block;
+}
+
+ul {
+    list-style-type: none;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    text-align: center;
+    align-items: center;
+}
+
+.btt {
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+    width: 150px;
+    height: 30px;
+    background-color: #00B4F0;
+    color: white;
+    margin-top: 25px;
+}
+
+.btt:hover {
+    background-color: #0090C4;
+}
+
+input,
+textarea {
+    width: 300px;
+    height: 30px;
+    resize: none;
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+}
+
+label {
+    margin-top: 10px;
+}
